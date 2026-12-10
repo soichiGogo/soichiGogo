@@ -11,6 +11,18 @@
 </h4>
 
 <div>
+<a href="https://apps.apple.com/jp/developer/soichiro-nakamura/id1788648002"><img src="assets/adgame-series.png" width="96" height="124" align="left" alt="広告のあのゲームのアイコン"></a>
+<a href="https://apps.apple.com/jp/developer/soichiro-nakamura/id1788648002"><b>広告のあのゲーム</b></a>&nbsp;&nbsp;<sub>シリーズ · App&nbsp;Store</sub><br>
+広告でよく見る「あのゲーム」を、広告どおりに遊べるシリーズ<br>
+<a href="https://apps.apple.com/jp/app/id6833380482"><img src="assets/adgame1.png" width="20" height="20" align="absmiddle" alt=""></a>&nbsp;<a href="https://apps.apple.com/jp/app/id6833380482">ゲートで軍団ラン</a>&nbsp;&nbsp;&nbsp;
+<a href="https://apps.apple.com/jp/app/id6834195435"><img src="assets/adgame2.png" width="20" height="20" align="absmiddle" alt=""></a>&nbsp;<a href="https://apps.apple.com/jp/app/id6834195435">数字タワー攻略</a>&nbsp;&nbsp;&nbsp;
+<img src="assets/adgame3-wip.png" width="20" height="20" align="absmiddle" alt="">&nbsp;<sub>3 作目を制作中</sub><br>
+<sub><b>テーマ</b>　AI エージェントで開発から公開まで · 3D モデルも音もコードで生成</sub><br>
+<sub><code>TypeScript</code> <code>three.js</code> <code>Capacitor</code> <code>Blender</code></sub>
+<br clear="left"><br>
+</div>
+
+<div>
 <a href="https://apps.apple.com/jp/app/id6824240625"><img src="assets/ukiyo-shogi.png" width="96" height="96" align="left" alt="浮世将棋のアイコン"></a>
 <a href="https://apps.apple.com/jp/app/id6824240625"><b>浮世将棋</b></a>&nbsp;&nbsp;<sub>App Store</sub><br>
 木彫りの武士が盤上で動く、ひとり用の 3D 将棋<br>
